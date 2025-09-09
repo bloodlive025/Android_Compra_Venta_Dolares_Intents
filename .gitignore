@@ -1,0 +1,56 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+# === Android / Gradle ===
+.gradle/
+build/
+**/build/
+local.properties
+.gradle/
+.gradle/*
+!gradle-wrapper.jar
+
+# === Android Studio ===
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# === Logs / Temp ===
+*.log
+*.temp
+*.tmp
+
+# === OS files ===
+.DS_Store
+Thumbs.db
+
+# === Keystore (si lo usas para firmar APKs) ===
+*.jks
+*.keystore
+
+# === Generated files ===
+captures/
+.externalNativeBuild/
+.cxx/
+
+# === Kotlin/Java ===
+*.class
+*.jar
+*.war
+*.ear
+
+# === Misc ===
+out/
